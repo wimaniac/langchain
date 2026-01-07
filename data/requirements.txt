@@ -1,0 +1,7 @@
+langchain
+langchain_ollama
+python-dotenv
+grandalf
+langchain_community
+pypdf
+jq
